@@ -1,0 +1,32 @@
+test_arm_closed (test_alarm.TestAlarm.test_arm_closed) ... ok
+test_arm_open (test_alarm.TestAlarm.test_arm_open) ... ok
+test_disarm (test_alarm.TestAlarm.test_disarm) ... ok
+test_disarmed_door (test_alarm.TestAlarm.test_disarmed_door) ... ok
+test_initial (test_alarm.TestAlarm.test_initial) ... ok
+test_latch (test_alarm.TestAlarm.test_latch) ... ok
+test_reset_closed (test_alarm.TestAlarm.test_reset_closed) ... ok
+test_reset_open (test_alarm.TestAlarm.test_reset_open) ... ok
+test_trigger (test_alarm.TestAlarm.test_trigger) ... ok
+test_bad_input (test_alarm.TestHTTP.test_bad_input) ... 127.0.0.1 - - [01/Dec/2026 16:13:59] "POST /api/sim/door HTTP/1.1" 400 -
+ok
+test_get_no_mutation (test_alarm.TestHTTP.test_get_no_mutation) ... 127.0.0.1 - - [01/Dec/2026 16:13:59] "GET /api/arm HTTP/1.1" 404 -
+127.0.0.1 - - [01/Dec/2026 16:13:59] "GET /api/state HTTP/1.1" 200 -
+ok
+test_internet_failure (test_alarm.TestHTTP.test_internet_failure) ... 127.0.0.1 - - [01/Dec/2026 16:14:00] "GET /api/internet HTTP/1.1" 503 -
+ok
+test_internet_success (test_alarm.TestHTTP.test_internet_success) ... 127.0.0.1 - - [01/Dec/2026 16:14:00] "GET /api/internet HTTP/1.1" 200 -
+ok
+test_missing_header (test_alarm.TestHTTP.test_missing_header) ... 127.0.0.1 - - [01/Dec/2026 16:14:01] "POST /api/arm HTTP/1.1" 403 -
+ok
+test_page (test_alarm.TestHTTP.test_page) ... 127.0.0.1 - - [01/Dec/2026 16:14:01] "GET / HTTP/1.1" 200 -
+ok
+test_workflow (test_alarm.TestHTTP.test_workflow) ... 127.0.0.1 - - [01/Dec/2026 16:14:02] "GET /api/state HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 16:14:02] "POST /api/arm HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 16:14:02] "POST /api/sim/door HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 16:14:02] "POST /api/disarm HTTP/1.1" 200 -
+ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 3.544s
+
+OK
